@@ -219,6 +219,7 @@ code.tt { padding: .15em .4em; border-radius: 6px; background: var(--surface-2);
 .center .tbl-wrap, .center .code, .center .box { text-align: left; }
 .mathd { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
 @media (max-width: 600px) {
+  .zd { white-space: normal; max-width: 100%; line-height: 1.35; } /* uzun video adında dakika kesilmesin */
   .mathd .katex-display { font-size: .86em; }
   .box-b { padding-left: 14px; padding-right: 14px; }
   .mathd { -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); mask-image: linear-gradient(90deg, #000 92%, transparent); }
